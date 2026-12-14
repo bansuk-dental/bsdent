@@ -17,7 +17,7 @@
 <meta name="google-site-verification" content="DRxUElBwwrWtqin7uSHXZCsNfnJJLZKCyf7w5K4ZWwQ">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bansuk Dental Clinic | English-Speaking Dentist in Central Seoul</title>
-<meta name="description" content="English-friendly dental clinic in central Seoul: root canal treatment, whitening, aesthetic dentistry and implants by a conservative dentistry specialist.">
+<meta name="description" content="Conservative dentistry and endodontics specialist clinic in central Seoul, English-friendly: root canal, re-treatment, apicoectomy, whitening, aesthetic dentistry and implants by a conservative dentistry specialist.">
 <link rel="canonical" href="https://en.bsdent.co.kr/">
 <link rel="alternate" hreflang="en" href="https://en.bsdent.co.kr/">
 <link rel="alternate" hreflang="ko" href="https://bsdent.co.kr/">
@@ -96,6 +96,11 @@ p,li,summary{text-wrap:pretty}
 .nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.78);backdrop-filter:saturate(180%) blur(18px);-webkit-backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid rgba(11,61,79,.06)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
 .nav img{height:38px;width:auto}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink)}
+.brand img{height:42px;width:auto}
+.brand span{display:flex;flex-direction:column;line-height:1.15}
+.brand b{font-size:17px;font-weight:800;letter-spacing:-.01em}
+.brand small{font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#1F7A6C}
 .nav ul{display:flex;gap:32px;list-style:none;padding:0;font-size:15px;font-weight:500}
 .nav ul a:hover{color:var(--link)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;font-weight:600;font-size:16px;padding:14px 28px;transition:transform .2s,box-shadow .2s;border:0;cursor:pointer;font-family:inherit}
@@ -108,6 +113,7 @@ p,li,summary{text-wrap:pretty}
 .tlink{color:var(--link);font-weight:600}
 .tag{font-size:14px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#1F7A6C}
 .hero .tlink{display:inline-block;padding:10px 0}
+.badge{display:inline-block;margin-bottom:22px;padding:8px 16px;border-radius:999px;background:#fff;border:1px solid rgba(31,122,108,.3);color:#1F7A6C;font-size:14px;font-weight:700;letter-spacing:.02em}
 
 /* hero */
 .hero{background:var(--grey);padding:96px 0 0;text-align:center;position:relative;overflow:hidden}
@@ -125,6 +131,10 @@ p,li,summary{text-wrap:pretty}
 .statement.in h2 span{opacity:1;transform:none}
 .statement h2 .grad{background:linear-gradient(90deg,var(--sky),var(--mint));-webkit-background-clip:text;background-clip:text;color:transparent}
 .statement p{color:#B9C7CC;font-size:20px;margin:36px auto 0;max-width:480px;text-wrap:balance}
+.pres{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:16px;max-width:1080px;margin:64px auto 0;text-align:left}
+.pres li{border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:24px}
+.pres h3{font-size:19px;color:var(--mint)}
+.statement .pres p{font-size:16px;margin:8px 0 0;max-width:none}
 
 /* hero service chips */
 .chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:32px}
@@ -143,6 +153,21 @@ p,li,summary{text-wrap:pretty}
 .menu strong{font-size:24px;letter-spacing:-.02em;text-align:right;white-space:nowrap}
 .menu small{display:block;font-size:14px;font-weight:600;color:#1F7A6C;text-transform:uppercase;letter-spacing:.06em}
 .menu .note{border:0;font-size:14px;color:var(--ink-2);padding:18px 0 8px}
+
+/* price list */
+.prices{padding:120px 0;background:#fff}
+.prices h2{font-size:clamp(34px,4.4vw,56px);line-height:1.06;letter-spacing:-.03em;font-weight:800;margin:14px 0 16px}
+.prices .lede{font-size:18px;color:var(--ink-2);margin-bottom:48px}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));gap:20px;align-items:start}
+.pcard{background:var(--grey);border-radius:22px;padding:28px}
+.pcard h3{font-size:20px;letter-spacing:-.01em;margin-bottom:8px}
+.pcard table{width:100%;border-collapse:collapse;font-size:16px}
+.pcard th,.pcard td{padding:12px 0;border-bottom:1px solid #E1E8EB;vertical-align:top}
+.pcard tr:last-child th,.pcard tr:last-child td{border:0}
+.pcard th{text-align:left;font-weight:500;color:var(--ink-2);padding-right:12px}
+.pcard td{text-align:right;font-weight:700;white-space:nowrap}
+.pcard td small{display:block;font-size:12px;font-weight:600;color:#1F7A6C;text-transform:uppercase;letter-spacing:.05em}
+.pcard p{font-size:14px;color:var(--ink-2);margin-top:12px}
 
 /* why */
 .why{display:grid;grid-template-columns:1fr 1fr;min-height:92vh}
@@ -166,6 +191,7 @@ p,li,summary{text-wrap:pretty}
 .c1{background:var(--navy);color:#fff}
 .c2{background:#fff}
 .c3{background:linear-gradient(160deg,#5BBDAD,#3AA8DF);color:var(--ink)}
+.card .sub{font-size:17px;margin-top:12px;font-weight:500}
 .c4{background:#fff}
 .c5{background:var(--night);color:#fff}
 .c1 img,.c4 img,.c2 img{position:absolute;inset:auto 0 0 0;height:55%;width:100%;object-fit:cover}
@@ -206,6 +232,7 @@ p,li,summary{text-wrap:pretty}
 .stories{padding:120px 0;background:#fff}
 .stories .wrap{display:grid;grid-template-columns:1fr 1.5fr;gap:64px;align-items:center}
 .stories h2{font-size:clamp(34px,4.4vw,56px);line-height:1.06;letter-spacing:-.03em;font-weight:800;margin:0 0 32px}
+.stories .lede{font-size:19px;color:var(--ink-2);margin-bottom:32px;max-width:440px}
 .vcar{width:min(360px,100%,calc((100vh - 180px)*9/16));margin:0 auto}
 .vids{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;list-style:none;padding:0;scrollbar-width:none;border-radius:22px}
 .vids::-webkit-scrollbar{display:none}
@@ -270,7 +297,8 @@ footer{background:var(--navy);color:#D5E2E6;padding:80px 0 40px;font-size:15px}
 footer .cols{display:grid;grid-template-columns:2fr 1.2fr 1fr;gap:48px}
 footer h4{color:#fff;font-size:14px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:16px}
 footer .logo{background:#fff;border-radius:10px;padding:10px 14px;display:inline-block;margin-bottom:24px}
-footer .logo img{height:28px}
+footer .logo img{height:36px}
+footer .logo.brand{display:inline-flex}
 footer li{list-style:none;margin-bottom:8px}
 footer ul{padding:0}
 footer .bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:56px;padding-top:24px;font-size:14px;color:#9FB3BA}
@@ -317,6 +345,7 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:56px;paddin
   .grid4{grid-template-columns:1fr}
   .card{height:440px}
 }
+@media (max-width:600px){.nav .wrap{gap:10px}.brand{min-width:0;gap:8px}.brand img{height:34px}.brand b{font-size:15px}.brand small{font-size:9.5px;white-space:normal}.nav .btn-sm{display:none}.badge{font-size:12px}}
 @media (max-width:360px){.nav img{height:30px}.hours-card{padding:8px 14px}.hours-card li{font-size:15px;gap:10px}}
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
@@ -329,13 +358,13 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:56px;paddin
 
 <nav class="nav">
   <div class="wrap">
-    <a href="#"><img src="img/logo.png" alt="Bansuk Dental Clinic — Conservative Dentistry & Endodontics" width="281" height="60"></a>
+    <a class="brand" href="#"><img src="img/logo-mark.png" alt="" width="143" height="144"><span><b>Bansuk Dental Clinic</b><small>Conservative Dentistry &amp; Endodontics</small></span></a>
     <ul>
       <li><a href="#statement">Introduction</a></li>
       <li><a href="#why">Director</a></li>
       <li><a href="#location">Location</a></li>
       <li><a href="#help">Services</a></li>
-      <li><a href="#help">Price &amp; Schedule</a></li>
+      <li><a href="#prices">Prices</a></li>
       <li><a href="#faq">FAQ</a></li>
     </ul>
     <div style="display:flex;gap:10px">
@@ -349,14 +378,17 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:56px;paddin
 <header class="hero" id="top">
   <a class="lang" href="https://bsdent.co.kr/" hreflang="ko" lang="ko">한국어</a>
   <div class="wrap">
+    <span class="badge rv">Specialist Clinic · Conservative Dentistry &amp; Endodontics</span>
     <h1 class="rv">Keep Your Natural Teeth.</h1>
-    <p class="rv">Bansuk Dental Clinic, located in the heart of Seoul, offers trusted care from specialists and English-friendly services for your dental needs.</p>
+    <p class="rv">Bansuk Dental Clinic, located in the heart of Seoul, is led by a board-certified specialist in conservative dentistry. We save your natural teeth first, with English-friendly care.</p>
     <div class="ctas rv">
       <a class="btn btn-mint" href="#book">Contact Us</a>
       <a class="tlink" href="https://booking.naver.com/booking/13/bizes/778342?area=plt" target="_blank" rel="noopener">Reservation ›</a>
     </div>
     <ul class="chips rv">
-      <li><a href="#help">Root Canal Treatment</a></li>
+      <li><a href="#statement">Root Canal Treatment</a></li>
+      <li><a href="#statement">Root Canal Re-treatment</a></li>
+      <li><a href="#statement">Apicoectomy</a></li>
       <li><a href="#smile">Whitening</a></li>
       <li><a href="#smile">Aesthetic Dentistry</a></li>
       <li><a href="#help">Restoration</a></li>
@@ -373,14 +405,21 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:56px;paddin
   <div class="wrap">
     <h2><span>Expertise in</span><span class="grad">Dental Preservation.</span></h2>
     <p class="rv">We specialize in preserving and restoring your natural teeth, ensuring long-term dental health through advanced treatments and a patient-centered approach.</p>
+    <ul class="pres rv">
+      <li><h3>Microscope Root Canal</h3><p>Magnified more than 20 times to treat what the eye cannot see.</p></li>
+      <li><h3>Root Canal Re-treatment</h3><p>Finding the real cause when a previous root canal has failed.</p></li>
+      <li><h3>Apicoectomy</h3><p>Removing infection at the root tip under the microscope.</p></li>
+      <li><h3>Intentional Replantation</h3><p>The last option to save a tooth instead of extracting it.</p></li>
+    </ul>
   </div>
 </section>
 
 <section class="stories" id="stories">
   <div class="wrap">
     <div>
-      <span class="tag rv">Patient Interviews</span>
-      <h2 class="rv" style="margin-top:14px">Happy Patients</h2>
+      <span class="tag rv">Patient Stories</span>
+      <h2 class="rv" style="margin:14px 0 18px">Treated in English, Back Home Smiling.</h2>
+      <p class="rv lede">Patients visiting from abroad share their experience:<br>clear explanations in English, careful treatment,<br>and a smooth return home.</p>
       <a class="btn btn-mint rv" href="#book">Contact Us</a>
     </div>
     <div class="vcar rv">
@@ -410,6 +449,86 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:56px;paddin
   </div>
 </section>
 
+<section class="prices" id="prices">
+  <div class="wrap">
+    <span class="tag rv">Price List</span>
+    <h2 class="rv">Clear prices for foreign patients.</h2>
+    <p class="rv lede">All prices in Korean won (₩).<br>Prices may vary depending on the complexity of the procedure.</p>
+    <div class="pgrid">
+      <div class="pcard rv">
+        <h3>Specialist Endodontics</h3>
+        <table>
+          <tr><th>Single canal teeth</th><td>₩300,000</td></tr>
+          <tr><th>Premolars</th><td>₩350,000</td></tr>
+          <tr><th>Molars</th><td>₩450,000</td></tr>
+          <tr><th>Re-treatment</th><td>+₩100,000</td></tr>
+          <tr><th>Core build-up</th><td>₩150,000</td></tr>
+          <tr><th>Post and core</th><td>₩300,000</td></tr>
+          <tr><th>Surgery / Apicoectomy</th><td>₩800,000</td></tr>
+        </table>
+      </div>
+      <div class="pcard rv">
+        <h3>Restorative</h3>
+        <table>
+          <tr><th>Resin filling (occlusal)</th><td>₩200,000</td></tr>
+          <tr><th>Resin filling (2-wall)</th><td>₩300,000</td></tr>
+          <tr><th>Indirect hybrid inlay</th><td>₩400,000</td></tr>
+          <tr><th>Emax inlay</th><td>₩450,000</td></tr>
+          <tr><th>Zirconia crown</th><td>₩600,000</td></tr>
+          <tr><th>Emax crown</th><td>₩650,000</td></tr>
+          <tr><th>Full gold crown</th><td>₩800,000</td></tr>
+        </table>
+      </div>
+      <div class="pcard rv">
+        <h3>Whitening &amp; Aesthetic</h3>
+        <table>
+          <tr><th>One-day office bleaching</th><td>₩440,000<small>tax refund</small></td></tr>
+          <tr><th>Home bleaching with night guard</th><td>₩440,000</td></tr>
+          <tr><th>Veneers</th><td>₩770,000<small>tax refund</small></td></tr>
+        </table>
+      </div>
+      <div class="pcard rv">
+        <h3>Consultation</h3>
+        <table>
+          <tr><th>Basic examination</th><td>₩30,000</td></tr>
+          <tr><th>Panoramic X-ray</th><td>₩50,000</td></tr>
+          <tr><th>Small radiograph</th><td>₩10,000 each</td></tr>
+          <tr><th>Cone-beam CT (3D)</th><td>₩50,000</td></tr>
+        </table>
+        <p>A panoramic X-ray is recommended for an accurate consultation.</p>
+      </div>
+      <div class="pcard rv">
+        <h3>Dental Hygiene</h3>
+        <table>
+          <tr><th>Tooth cleaning (by hygienist)</th><td>₩70,000</td></tr>
+          <tr><th>Scaling and root planing</th><td>₩100,000<small>per jaw</small></td></tr>
+          <tr><th>Non-surgical gum treatment</th><td>₩180,000<small>per jaw</small></td></tr>
+          <tr><th>Surgical gum treatment</th><td>₩350,000</td></tr>
+        </table>
+      </div>
+      <div class="pcard rv">
+        <h3>Implant</h3>
+        <table>
+          <tr><th>Anterior implant</th><td>₩1,500,000</td></tr>
+          <tr><th>Posterior implant</th><td>₩1,200,000</td></tr>
+          <tr><th>Bone graft</th><td>₩500,000–800,000</td></tr>
+          <tr><th>Sinus lift</th><td>₩500,000–1,000,000</td></tr>
+          <tr><th>Temporary denture</th><td>₩300,000</td></tr>
+        </table>
+        <p>Osstem implant is the first choice.<br>Straumann (Swiss) is available on request.</p>
+      </div>
+      <div class="pcard rv">
+        <h3>Tooth Extraction</h3>
+        <table>
+          <tr><th>Simple extraction</th><td>₩100,000</td></tr>
+          <tr><th>Split extraction</th><td>₩150,000</td></tr>
+          <tr><th>Wisdom tooth extraction</th><td>₩250,000</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="why" id="why">
   <div class="txt">
     <span class="tag rv">Director</span>
@@ -417,6 +536,7 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:56px;paddin
     <ul class="checks rv">
       <li>Certified Specialist in Conservative Dentistry — internship and residency at Seoul St. Mary's Hospital</li>
       <li>International Member of the American Association of Endodontists (AAE)</li>
+      <li>Board-certified in Advanced General Dentistry</li>
       <li>English-speaking dentist for local and international patients</li>
     </ul>
     <div class="ctas rv">
@@ -434,7 +554,7 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:56px;paddin
   </div>
   <div class="rail" id="rail">
     <article class="card c1">
-      <h3>Highly Skilled Specialist</h3>
+      <h3>Board-Certified Specialist in Conservative Dentistry</h3>
       <img src="img/treating-960.webp" alt="Dr. Kim working under a dental microscope" loading="lazy" width="960" height="640">
     </article>
     <article class="card c2">
@@ -443,7 +563,7 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:56px;paddin
     </article>
     <article class="card c3">
       <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#0B3D4F" stroke-width="1.6"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg>
-      <h3>National Health Insurance (NHI) for Foreign Residents</h3>
+      <div><h3>Self-pay Patients Welcome</h3><p class="sub">National Health Insurance (NHI) for foreign residents is also accepted.</p></div>
     </article>
     <article class="card c4">
       <h3>Prime Location in Central Seoul</h3>
@@ -457,10 +577,10 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:56px;paddin
 </section>
 
 <section class="inside">
-  <div class="head wrap"><span class="tag" style="color:#5BBDAD">Advanced Dental Equipment</span><h2 class="rv" style="margin-top:12px">Inside Bansuk Dental Clinic.</h2></div>
-  <figure class="panel"><img src="img/room-1600.webp" srcset="img/room-800.webp 800w, img/room-1600.webp 1600w, img/room-2400.webp 2400w" sizes="100vw" alt="Treatment room" loading="lazy"><figcaption>Treatment room<small>The Exchange Seoul, 4F</small></figcaption></figure>
-  <figure class="panel"><img src="img/microscope-1600.webp" srcset="img/microscope-800.webp 800w, img/microscope-1600.webp 1600w, img/microscope-2400.webp 2400w" sizes="100vw" alt="ZEISS dental microscope" loading="lazy"><figcaption>ZEISS EXTARO 300 Dental Microscope<small>For high-precision endodontic treatments</small></figcaption></figure>
-  <figure class="panel"><img src="img/equipment-1600.webp" srcset="img/equipment-800.webp 800w, img/equipment-1600.webp 1600w, img/equipment-2400.webp 2400w" sizes="100vw" alt="Dental unit and handpieces" loading="lazy"><figcaption>Treatment unit</figcaption></figure>
+  <div class="head wrap"><span class="tag" style="color:#5BBDAD">Advanced German-Made Equipment</span><h2 class="rv" style="margin-top:12px">Inside Bansuk Dental Clinic.</h2></div>
+  <figure class="panel"><img src="img/room-1600.webp" srcset="img/room-800.webp 800w, img/room-1600.webp 1600w, img/room-2400.webp 2400w" sizes="100vw" alt="Treatment room" loading="lazy"><figcaption>Premium German-made treatment chairs<small>Dentsply Sirona, made in Germany</small></figcaption></figure>
+  <figure class="panel"><img src="img/microscope-1600.webp" srcset="img/microscope-800.webp 800w, img/microscope-1600.webp 1600w, img/microscope-2400.webp 2400w" sizes="100vw" alt="ZEISS dental microscope" loading="lazy"><figcaption>ZEISS EXTARO 300 Dental Microscope<small>German precision optics for high-precision endodontic treatment</small></figcaption></figure>
+  <figure class="panel"><img src="img/equipment-1600.webp" srcset="img/equipment-800.webp 800w, img/equipment-1600.webp 1600w, img/equipment-2400.webp 2400w" sizes="100vw" alt="Dental unit and handpieces" loading="lazy"><figcaption>State-of-the-art treatment unit<small>Dentsply Sirona, made in Germany</small></figcaption></figure>
 </section>
 
 <section class="loc" id="location">
@@ -548,64 +668,6 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:56px;paddin
           <li>Posterior implants: ₩1,200,000</li>
         </ul>
         <p>Osstem implant is the first choice.<br>You can opt for Straumann.<br>Prices may vary depending on the complexity of the procedure.</p>
-      </details>
-      <details id="prices">
-        <summary>Detailed Price List</summary>
-        <p>Service price for foreign customers.</p>
-        <p><strong>Consultation</strong></p>
-        <ul>
-          <li>Basic examination: ₩30,000</li>
-          <li>Panoramic X-ray: ₩50,000</li>
-          <li>Small Radiographs: ₩10,000 each</li>
-          <li>Cone-beam CT (3D): ₩50,000</li>
-        </ul>
-        <p>Panoramic X-ray is recommended<br>for accurate consultation.</p>
-        <p><strong>Dental Hygiene</strong></p>
-        <ul>
-          <li>Scaling and Root Planing: ₩100,000 (one jaw each)</li>
-          <li>Non-surgical Treatment: ₩180,000 (one jaw each)</li>
-          <li>Surgical Treatment: ₩350,000</li>
-          <li>Tooth Cleaning (by dental hygienist): ₩70,000</li>
-        </ul>
-        <p><strong>Implant Treatment</strong></p>
-        <ul>
-          <li>Anterior Implants: ₩1,500,000</li>
-          <li>Posterior Implants: ₩1,200,000</li>
-          <li>Bone Graft: ₩500,000–800,000</li>
-          <li>Sinus Lift: ₩500,000–1,000,000</li>
-          <li>Temporary Denture: ₩300,000</li>
-        </ul>
-        <p>Osstem implant is the first choice,<br>but you can opt for Straumann (Swiss).<br>Bone graft materials are optional<br>for better prognosis results.</p>
-        <p><strong>Tooth Extraction</strong></p>
-        <ul>
-          <li>Simple Extraction: ₩100,000</li>
-          <li>Split Extraction: ₩150,000</li>
-          <li>Wisdom Tooth Extraction: ₩250,000</li>
-        </ul>
-        <p><strong>Specialist Endodontics</strong></p>
-        <ul>
-          <li>Single Canal Teeth: ₩300,000</li>
-          <li>Premolars: ₩350,000</li>
-          <li>Molars: ₩450,000</li>
-          <li>Core Build-up: ₩150,000</li>
-          <li>Post and Core: ₩300,000</li>
-          <li>Surgery / Apicoectomy: ₩800,000</li>
-        </ul>
-        <p>Re-treatment incurs an additional fee<br>of ₩100,000.</p>
-        <p><strong>Restorative</strong></p>
-        <ul>
-          <li>Composite Resin Filling (occlusal surface): ₩200,000</li>
-          <li>Composite Resin Filling (2-wall defect): ₩300,000</li>
-          <li>Indirect Hybrid Inlay: ₩400,000</li>
-          <li>Emax Inlay: ₩450,000</li>
-          <li>Zirconia Crown: ₩600,000</li>
-          <li>Emax Crown: ₩650,000</li>
-          <li>Full Gold Crown: ₩800,000</li>
-          <li>Veneers: ₩770,000 (tax refund)</li>
-          <li>Home Bleaching with Night Guard: ₩440,000</li>
-          <li>One-day Office Bleaching: ₩440,000 (tax refund)</li>
-        </ul>
-        <p>Prices may vary depending on<br>the complexity of the procedure.</p>
       </details>
       <details>
         <summary>Does National Health Insurance (NHI) cover foreign residents?</summary>
@@ -704,7 +766,7 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:56px;paddin
   <div class="wrap">
     <div class="cols">
       <div>
-        <span class="logo"><img src="img/logo.png" alt="Bansuk Dental Clinic" width="281" height="60"></span>
+        <span class="logo brand"><img src="img/logo-mark.png" alt="" width="143" height="144"><span><b>Bansuk Dental Clinic</b><small>Conservative Dentistry &amp; Endodontics</small></span></span>
         <p>19, Mugyo-ro, Jung-gu, Seoul, Republic of Korea (4F)<br>The Exchange Seoul · City Hall Station, Exit 4</p>
         <p style="margin-top:12px">Phone: <a href="tel:+8227762080">+82-2-776-2080</a><br>Email: <a href="mailto:bansukdentalclinic@gmail.com">bansukdentalclinic@gmail.com</a><br>WhatsApp: <a href="#book" data-wa>+82 10-5852-4222</a></p>
         <p style="margin-top:12px"><a href="https://www.instagram.com/bansuk_dental/" target="_blank" rel="noopener">Instagram</a> · <a href="https://naver.me/FYaxFhJV" target="_blank" rel="noopener">Naver</a> · <a href="https://www.google.co.kr/maps/place/%EB%B0%98%EC%84%9D%EC%B9%98%EA%B3%BC%EB%B3%B4%EC%A1%B4%EA%B3%BC%EC%B9%98%EA%B3%BC%EC%9D%98%EC%9B%90(Bansuk+Dental+Clinic)/data=!3m1!4b1!4m4!3m3!1s0x357ca35c0c6ce72b:0x53371b1b0e85fa2a!16s%2Fg%2F11s9d7f8gy!20s8Q98HX9H%2B3J7?entry=ttu&amp;g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Google</a></p>
@@ -805,8 +867,6 @@ document.getElementById('prev').onclick=()=>rail.scrollBy({left:-440,behavior:'s
 document.getElementById('next').onclick=()=>rail.scrollBy({left:440,behavior:'smooth'});
 // highlight today's hours, current year
 const d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Seoul',weekday:'short'}).format(new Date()));document.querySelectorAll('.hours li[data-d]').forEach(li=>li.classList.toggle('today',li.dataset.d.split(',').includes(String(d))));
-// links to the price list open it
-document.querySelectorAll('a[href="#prices"]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('prices').open=true}));
 document.getElementById('yr').textContent=new Date().getFullYear();
 </script>
 <script>
